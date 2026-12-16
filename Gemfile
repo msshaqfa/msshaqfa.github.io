@@ -10,4 +10,5 @@ group :jekyll_plugins do
 end
 
 gem 'github-pages'
+gem 'commonmarker', '0.23.12'
 gem 'connection_pool', '2.5.0'
