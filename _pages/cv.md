@@ -45,9 +45,12 @@ _The Islamic University of Gaza (IUG), Palestine_
 
 ## Work Experience
 
+**[Chargé de recherche (CR) · Tenured Research Scientist, CNRS](https://carrieres.cnrs.fr/en/news/international-researchers-jointhecnrs/)**<br>
+Based at [LEM3 (UMR 7239)](https://lem3.univ-lorraine.fr/), Université de Lorraine, Metz, France, from January 2027.
+
 **Postdoctoral Fellow**
 _ETH Zürich, Zürich, Switzerland_
-**Oct 2025 – Oct 2026**
+**Oct 2025 – 30 Nov 2026**
 - [Manifold harmonics for a high–fidelity spectral–Galerkin solver of shell–like engineering problems](https://data.snf.ch/grants/grant/235509)
 
 

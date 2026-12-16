@@ -3,7 +3,7 @@ permalink: /
 title: "Mahmoud Shaqfa - Science"
 layout: home
 author_profile: false
-hero_text: "Postdoc fellow &mdash; Seminar for Applied Mathematics (SAM), D-MATH"
+hero_text: "Tenured CNRS Research Scientist (Chargé de Recherche)"
 redirect_from: 
   - /about/
   - /about.html
@@ -17,6 +17,10 @@ redirect_from:
 
 ## About
 
+I am a tenured CNRS [Research Scientist (*chargé de recherche*, CR)](https://carrieres.cnrs.fr/en/news/international-researchers-jointhecnrs/). Starting in January 2027, I will be based at the [Laboratoire d’Étude des Microstructures et de Mécanique des Matériaux (LEM3, UMR 7239)](https://lem3.univ-lorraine.fr/) at Université de Lorraine in Metz, France. Read more in my [CNRS Competition 2026 post]({{ "/posts/2026/06/CNRS-Competition/" | relative_url }}).
+
+From October 2025 to 30 November 2026, I was a postdoctoral fellow at ETH Zürich in the Seminar for Applied Mathematics (SAM), Department of Mathematics, where I worked with Professor Ralf Hiptmair.
+
 I obtained my Bachelor's degree in Civil Engineering at the Islamic University of Gaza (IUG) in 2014.
 Later, I received my Master's in Structural Engineering from the University of Pécs in 2017 (Hungary).
 In 2018, I moved to Switzerland to pursue my Ph.D. at École Polytechnique Fédérale de Lausanne (EPFL), conducting research at the Earthquake Engineering and Structural Dynamics (EESD) Laboratory under the supervision of Prof. Katrin Beyer from 2018 to 2022.
@@ -25,10 +29,6 @@ After that, I briefly worked as a postdoctoral fellow at EESD for 4 months.
 In 2023, after being awarded the prestigious PostDoc.Mobility grant from the Swiss National Science Foundation (SNSF), I moved to the USA to join the van Rees Laboratory (led by Prof. Wim van Rees at MIT).
 
 From February to the end of September 2025, I worked with Prof. Josip Atalić as a scientist at the Croatian Centre for Earthquake Engineering at the University of Zagreb (UniZg).
-
-Currently, I am a postdoc researcher at ETH Zürich (Switzerland) in the Department of Mathematics (D-MATH) at the Seminar for Applied Mathematics (SAM). This position is hosted in the groups of Prof. Ralf Hiptmair and Prof. Habib Ammari.
-
-Soon, I will be joining a tenured Chargé de Recherche (CR) position at CNRS in the Laboratory of Microstructure Studies and Mechanics of Materials (LEM3), Metz, France. Read more in my [CNRS Competition 2026 post]({{ "/posts/2026/06/CNRS-Competition/" | relative_url }})
 
 ---
 
